@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌍 Language Translation Tool</h1>
+
+    <div class="counter">
+        Characters: <span id="count">0</span>
+    </div>
+
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <div class="language-box">
+
+        <select id="sourceLang">
+            <option value="en">English</option>
+            <option value="te">Telugu</option>
+            <option value="hi">Hindi</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="es">Spanish</option>
+        </select>
+
+        <button id="swapBtn">⇄</button>
+
+        <select id="targetLang">
+            <option value="te">Telugu</option>
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="es">Spanish</option>
+        </select>
+
+    </div>
+
+    <button class="translate-btn" onclick="translateText()">
+        Translate
+    </button>
+
+    <div class="loading" id="loading">
+        Translating...
+    </div>
+
+    <textarea id="outputText" placeholder="Translated text will appear here..."></textarea>
+
+    <div class="button-group">
+        <button onclick="copyText()">📋 Copy</button>
+        <button onclick="speakText()">🔊 Speak</button>
+        <button onclick="clearText()">🗑 Clear</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
